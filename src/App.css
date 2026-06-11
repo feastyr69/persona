@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #0a0a0f;
+  --color-void-light: #12121a;
+  --color-bone: #f5f0e8;
+  --color-bone-dim: #a8a29e;
+  --color-accent: #e2e8f0;
+  --color-highlight: #ffffff;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-void-light);
+  font-family: var(--font-body);
+}
